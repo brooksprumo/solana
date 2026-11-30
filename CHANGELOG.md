@@ -54,6 +54,11 @@ Release channels have their own copy of this changelog:
 
 #### Breaking
 
+* The following `solana` subcommands have been removed:
+  * `solana supply`
+  * `solana total-supply`
+  * `solana largest-accounts`
+
 #### Changes
 
 * `solana-keygen verify` now returns an error instead of panicking when the public key isn't
